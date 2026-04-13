@@ -1,15 +1,9 @@
 #include <iostream>
-
-char func(std::string &s)
-{
-    return s[0];
-}
+#include "smart_pointer.hpp"
 
 int main()
 {
-
-    std::string s("mukul");
-    func(s) = 'd';
-    std::cout << s << std::endl;
-    return 0;
+    std::cout << "hello" << std::endl;
+    UniquePtr<int> ptr(new int(5));
+    std::cout << *ptr << std::endl;
 }
